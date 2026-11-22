@@ -50,7 +50,7 @@ export const getAllNesRelease = async (): Promise<NewsReleaseType[]> => {
 
         const newsFeed = news.rows.map(news => ({
             ...news,
-            image: `${process.env.NEXT_PUBLIC_APPWRITE_PUBLIC_URL}/storage/buckets/${process.env.NEXT_PUBLIC_APPWRITE_IMAGE_BUCKET_ID}/files/${news.imageId}/view?project=${process.env.NEXT_PUBLIC_APPWRITE_PROJECT_ID}&mode=admin`
+            image: `${process.env.NEXT_PUBLIC_APPWRITE_PUBLIC_URL}/storage/buckets/${process.env.NEXT_PUBLIC_APPWRITE_IMAGE_BUCKET_ID}/files/${news.imageId}/view?project=${process.env.NEXT_PUBLIC_APPWRITE_PROJECT_ID}&environment=&impersonateuserid=&mode=admin`
         }))
         
         return parseStringify(newsFeed);
